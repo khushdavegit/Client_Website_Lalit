@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Lalit | Esports Operations</title>
+    <meta name="description" content="Get in touch with Lalit - Esports Operations Head & Manager.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern Tech Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Gaming Particles -->
+    <div id="tsparticles"></div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="nav-container container">
+            <a href="index.html" class="logo-container">
+                <img src="LOGO.jpeg" alt="Lalit Mewara" class="logo-img">
+                <span class="logo-text">LALIT</span>
+            </a>
+            
+            <nav class="header-nav">
+                <a href="index.html">HOME</a>
+                <a href="contact.html" class="active">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="contact-wrapper container">
+        <h1 class="metallic-red section-title fade-in">Let's Connect</h1>
+        
+        <div class="contact-grid">
+            <!-- Column 1: Contact Details -->
+            <div class="contact-links-column fade-in">
+                <div class="contact-links">
+                    <a href="mailto:lalitmewara1803@gmail.com" class="btn-tech">
+                        <i class="fas fa-envelope btn-icon"></i>
+                        <span class="btn-text">lalitmewara1803@gmail.com</span>
+                    </a>
+                    
+                    <a href="tel:+919602646383" class="btn-tech">
+                        <i class="fas fa-phone-alt btn-icon"></i>
+                        <span class="btn-text">+91 9602646383</span>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/ig.lalit007?igsh=ZjR4cWhkb2R0MGVr" target="_blank" rel="noopener noreferrer" class="btn-tech">
+                        <i class="fab fa-instagram btn-icon"></i>
+                        <span class="btn-text">Instagram</span>
+                    </a>
+                    
+                    <a href="https://x.com/li_t007" target="_blank" rel="noopener noreferrer" class="btn-tech">
+                        <i class="fab fa-twitter btn-icon"></i>
+                        <span class="btn-text">Twitter / X</span>
+                    </a>
+                    
+                    <a href="https://discord.com/users/742380856978571365" target="_blank" rel="noopener noreferrer" class="btn-tech">
+                        <i class="fab fa-discord btn-icon"></i>
+                        <span class="btn-text">Discord</span>
+                    </a>
+                    
+                    <a href="https://maps.google.com/?q=Pali,Rajasthan" target="_blank" rel="noopener noreferrer" class="btn-tech">
+                        <i class="fas fa-map-marker-alt btn-icon"></i>
+                        <span class="btn-text">Pali, Rajasthan</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Direct Message Form -->
+            <div class="contact-form-column glass-card fade-in" style="margin-bottom: 0;">
+                <form class="contact-form" action="#" method="POST">
+                    <input class="input-field" type="text" placeholder="Name" required>
+                    <input class="input-field" type="email" placeholder="Email" required>
+                    <input class="input-field" type="text" placeholder="Discord ID">
+                    <textarea class="input-field" placeholder="Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shared Interactive Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>
+
+        // Intersection Observer for Scroll Fade-in Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        setTimeout(() => {
+            document.querySelectorAll('.fade-in').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight) el.classList.add('visible');
+            });
+        }, 100);
+
+        // tsparticles Gaming Red & Black Animation
+        tsParticles.load("tsparticles", {
+            background: { color: { value: "#0a0a0a" } },
+            fpsLimit: 60,
+            interactivity: {
+                events: {
+                    onClick: { enable: true, mode: "push" },
+                    onHover: { enable: true, mode: "repulse" },
+                    resize: true
+                },
+                modes: {
+                    push: { quantity: 4 },
+                    repulse: { distance: 100, duration: 0.4 }
+                }
+            },
+            particles: {
+                color: { value: "#ff003c" },
+                links: {
+                    color: "#ff003c",
+                    distance: 150,
+                    enable: true,
+                    opacity: 0.5,
+                    width: 1.5
+                },
+                collisions: { enable: false },
+                move: {
+                    directions: "none",
+                    enable: true,
+                    outModes: { default: "bounce" },
+                    random: false,
+                    speed: 1.5,
+                    straight: false
+                },
+                number: {
+                    density: { enable: true, area: 800 },
+                    value: 80
+                },
+                opacity: { value: 0.7 },
+                shape: { type: "circle" },
+                size: { value: { min: 1, max: 3 } }
+            },
+            detectRetina: true
+        });
+    </script>
+</body>
+</html>
